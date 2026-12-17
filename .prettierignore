@@ -1,0 +1,9 @@
+# Hugo output
+public/
+resources/
+
+# Go templates: Prettier's HTML parser would mangle {{ }} actions
+layouts/
+
+# Files copied as-is to the site
+static/

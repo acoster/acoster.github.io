@@ -1,5 +1,5 @@
 baseURL = "https://alex.coster.ch/"
-languageCode = "en"
+locale = "en"
 title = "Alex Coster"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
