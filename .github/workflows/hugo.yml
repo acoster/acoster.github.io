@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # Bump this to the current release: https://github.com/gohugoio/hugo/releases
-      HUGO_VERSION: 0.147.9
+      HUGO_VERSION: 0.172.2
       HUGO_ENVIRONMENT: production
       TZ: Europe/Zurich
     steps:
