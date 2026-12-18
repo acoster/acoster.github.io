@@ -26,3 +26,7 @@ hugo new content posts/my-post.md
 
 Every push to `main` runs `.github/workflows/hugo.yml`, which builds the site
 and publishes it to Pages.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
