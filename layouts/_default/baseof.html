@@ -17,8 +17,6 @@
   <main>
     {{ block "main" . }}{{ end }}
   </main>
-  <footer class="site-footer">
-    <p>&copy; {{ now.Year }} {{ site.Title }}{{ with site.GetPage "/posts" }}{{ with .OutputFormats.Get "rss" }} · <a href="{{ .RelPermalink }}">RSS</a>{{ end }}{{ end }}</p>
-  </footer>
+  {{ partial "footer.html" . }}
 </body>
 </html>
